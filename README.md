@@ -4,7 +4,7 @@
 
 ### What code were you given? What code did you create yourself?
 
-For Project Two, I worked on developing a pirate intelligent agent that uses reinforcement learning and neural networks to navigate a maze and locate treasure. I was provided with starter code that established the game environment, maze layout, available actions, and foundational functions needed for the intelligent agent. My responsibility was to complete the reinforcement learning algorithm using deep Q-learning. This involved implementing logic that allowed the agent to explore its environment, learn from previous experiences, and improve its decision-making over time. This project helped me better understand how artificial intelligence can learn through trial and error rather than relying entirely on predetermined instructions.
+For Project Two, I worked on developing a pirate intelligent agent that uses reinforcement learning and neural networks to navigate a maze and locate treasure. I was provided with a starter Jupyter Notebook, the TreasureMaze.py class that defines the game environment, and the GameExperience.py class that stores experiences for replay. The starter notebook also included the maze, neural network model, helper functions, and a skeleton for the qtrain() function. My main contribution was completing the deep Q-learning training loop. I implemented action selection using exploration and exploitation, stored the agent's experiences, trained the model on replayed experiences, updated the target network, and adjusted the exploration rate over time. In my recorded training run, the agent reached a 100% recent win rate at epoch 498, and the final completion check returned True. This project helped me understand how intelligent agents can improve their decisions through trial and error rather than relying entirely on predetermined instructions.
 
 ### What do computer scientists do and why does it matter?
 
@@ -17,3 +17,9 @@ As a computer scientist, I approach problems by first identifying the problem an
 ### What are my ethical responsibilities to the end user and the organization?
 
 My ethical responsibilities as a computer scientist include protecting user privacy, maintaining data security, reducing bias, and ensuring that the systems I develop are reliable and safe. I also have a responsibility to be transparent about the capabilities and limitations of technology, especially when working with artificial intelligence. When developing solutions for an organization, it is important to follow ethical standards, maintain confidentiality, and consider the potential consequences of the technology being implemented. One of my biggest takeaways from this course is that artificial intelligence should be used to support human decision-making rather than replace it. As a future computer science professional, I want to develop solutions that are not only effective but also responsible, accessible, and beneficial to the people using them.
+
+## Portfolio Artifact
+
+- [Pirate Intelligent Agent Jupyter Notebook](Bridget_Wood_TreasureHuntGame.ipynb)
+
+The notebook was reconstructed from the submitted HTML export, preserving the code cells and recorded outputs. To rerun the project, the course-provided TreasureMaze.py, GameExperience.py, and requirements.txt files are needed; these supporting files were not included in the export. The recorded results are from the original run, not a new execution.
